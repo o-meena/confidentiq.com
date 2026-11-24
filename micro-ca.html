@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Micro CA - ConfidentIQ</title>
+<meta name="description" content="Micro CA from ConfidentIQ: a small-footprint certificate authority at the plant, the store or the fleet. It issues locally under a signed, bounded policy, keeps working when the link is down, and is governed centrally.">
+<link rel="canonical" href="https://www.confidentiq.com/micro-ca.html">
+<meta property="og:title" content="Micro CA - ConfidentIQ">
+<meta property="og:description" content="A small-footprint certificate authority at the site, issuing locally under a policy set centrally.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.confidentiq.com/micro-ca.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="components.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html" aria-label="ConfidentIQ home">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
+      <span>ConfidentIQ</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li class="has-menu">
+          <a href="index.html#offerings" class="is-current">Products</a>
+          <div class="submenu">
+            <a href="ivip.html"><strong>ConfidentIQ IVIP</strong><span>Identity visibility and intelligence</span></a>
+            <a href="enterprise-pki.html"><strong>Enterprise PKI</strong><span>Certificate and attribute authority</span></a>
+            <a href="micro-ca.html" aria-current="page"><strong>Micro CA</strong><span>Local issuance for sites and fleets</span></a>
+          </div>
+        </li>
+        <li class="has-menu">
+          <a href="solutions.html">Solutions</a>
+          <div class="submenu submenu--two">
+            <a href="post-quantum.html"><strong>Post-quantum cryptography</strong><span>Inventory, rank and migrate in stages</span></a>
+            <a href="solutions.html#outages"><strong>Certificate outages</strong><span>See expiry early and renew automatically</span></a>
+            <a href="solutions.html#sovereign"><strong>Air-gapped and sovereign PKI</strong><span>Keep the root and the data where rules require</span></a>
+            <a href="solutions.html#devices"><strong>Device and IoT identity</strong><span>Certificates issued where devices are</span></a>
+            <a href="solutions.html#ai-agents"><strong>AI agent identity</strong><span>An owner and a limit for every agent</span></a>
+            <a href="solutions.html#evidence"><strong>Audit evidence</strong><span>Records an auditor can read</span></a>
+            <a href="solutions.html#industries"><strong>By industry</strong><span>Finance, manufacturing, energy and more</span></a>
+            <a href="solutions.html"><strong>All solutions</strong><span>Start from the problem you have</span></a>
+          </div>
+        </li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li class="has-menu">
+          <a href="company.html">Company</a>
+          <div class="submenu submenu--right">
+            <a href="company.html"><strong>About ConfidentIQ</strong><span>Who we are and what we commit to</span></a>
+            <a href="contact.html"><strong>Contact us</strong><span>Talk to the team that builds it</span></a>
+            <a href="privacy.html"><strong>Privacy notice</strong><span>What this site collects</span></a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch theme" hidden>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="contact.html">Talk to us</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav class="menu-links" aria-label="Main, small screens">
+          <p class="menu-group">Products</p>
+          <a href="ivip.html">ConfidentIQ IVIP</a>
+          <a href="enterprise-pki.html">Enterprise PKI</a>
+          <a href="micro-ca.html">Micro CA</a>
+          <p class="menu-group">Solutions</p>
+          <a href="post-quantum.html">Post-quantum cryptography</a>
+          <a href="solutions.html#outages">Certificate outages</a>
+          <a href="solutions.html#sovereign">Air-gapped and sovereign PKI</a>
+          <a href="solutions.html#devices">Device and IoT identity</a>
+          <a href="solutions.html#ai-agents">AI agent identity</a>
+          <a href="solutions.html#evidence">Audit evidence</a>
+          <a href="solutions.html">All solutions</a>
+          <p class="menu-group">Services and resources</p>
+          <a href="services.html">Professional services</a>
+          <a href="resources.html">Resources</a>
+          <p class="menu-group">Company</p>
+          <a href="company.html">About ConfidentIQ</a>
+          <a href="contact.html">Contact us</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Issue certificates where the devices are.</h1>
+        <p class="lead">Micro CA is a small-footprint certificate authority that runs at the plant, the store, the substation or the fleet depot. It issues locally inside a bounded, delegated trust domain, even when the link to the centre is down, under policy written centrally.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="contact.html">Talk to us</a>
+          <a class="btn btn-secondary" href="#topologies">See hierarchy options <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        </div>
+      </div>
+      <figure class="panel">
+        <svg class="dg" viewBox="0 0 476 410" role="img" aria-labelledby="mca-hero-title mca-hero-desc">
+          <title id="mca-hero-title">A cascading hierarchy from an enterprise root to a device</title>
+          <desc id="mca-hero-desc">An offline enterprise root signs a Micro CA for a region. The regional Micro CA signs a Micro CA for a plant, which signs a Micro CA for a production line, which issues certificates to devices. A central governance service holding policy, inventory and audit connects to each Micro CA over links that may drop.</desc>
+          <rect class="dg-fence" x="4" y="6" width="184" height="76" rx="10"/>
+          <rect class="dg-box" x="16" y="18" width="160" height="52" rx="6"/>
+          <text x="96" y="40">Enterprise root</text>
+          <text class="dg-sub" x="96" y="58">kept offline</text>
+
+          <rect class="dg-box" x="300" y="18" width="164" height="52" rx="6"/>
+          <text x="382" y="40">Central governance</text>
+          <text class="dg-sub" x="382" y="58">policy, inventory, audit</text>
+          <path class="dg-dash" d="M440 70V304H386M440 132H246M440 218H316"/>
+
+          <path class="dg-line" d="M44 70V132H86M114 156V218H156M184 242V304H226M254 328V373H296"/>
+
+          <rect class="dg-box" x="86" y="108" width="160" height="48" rx="6"/>
+          <text x="166" y="129">Micro CA</text>
+          <text class="dg-sub" x="166" y="146">region</text>
+
+          <rect class="dg-box" x="156" y="194" width="160" height="48" rx="6"/>
+          <text x="236" y="215">Micro CA</text>
+          <text class="dg-sub" x="236" y="232">plant</text>
+
+          <rect class="dg-box" x="226" y="280" width="160" height="48" rx="6"/>
+          <text x="306" y="301">Micro CA</text>
+          <text class="dg-sub" x="306" y="318">production line</text>
+
+          <g class="dg-leaf">
+            <rect x="302" y="366" width="14" height="14"/><rect x="324" y="366" width="14" height="14"/><rect x="346" y="366" width="14" height="14"/><rect x="368" y="366" width="14" height="14"/><rect x="390" y="366" width="14" height="14"/>
+          </g>
+          <text class="dg-sub" x="353" y="400">devices</text>
+        </svg>
+        <figcaption class="figure-note">Solid lines are the chain of trust. Every level holds its own key pair. Dashed lines carry policy and records, and can drop.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="why-h">Why a Micro CA is needed</h2>
+        <p>Trust boundaries now reach production lines, industrial networks, shops, energy installations and vehicles. A single central certificate authority does not always give these places the locality or continuity they need.</p>
+      </div>
+      <dl class="spec">
+        <div>
+          <dt>Operational proximity</dt>
+          <dd>Remote locations and factory cells need low-latency enrolment and renewal without a round trip to a central signer.</dd>
+        </div>
+        <div>
+          <dt>Continuity and segmentation</dt>
+          <dd>Production sites, fleets, regional clusters, stores and isolated networks each get a delegated trust domain with its own bounded issuance policy.</dd>
+        </div>
+        <div>
+          <dt>Identity scale</dt>
+          <dd>Hundreds to thousands of machine, workload, gateway and device identities need scheduled and event-driven lifecycle operations inside each environment.</dd>
+        </div>
+        <div>
+          <dt>Mixed endpoints</dt>
+          <dd>Modern endpoints use standards-based enrolment. Legacy devices may need an identity that is mediated, issued or held by a gateway.</dd>
+        </div>
+        <div>
+          <dt>Managed lifecycle</dt>
+          <dd>Issuance is tied to asset registration, certificate revocation, site decommissioning, cloud identity status and usable audit evidence.</dd>
+        </div>
+        <div>
+          <dt>Crypto agility</dt>
+          <dd>Classical, post-quantum and hybrid adoption need centrally governed profiles that match what endpoints and verifiers actually support.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="topologies" aria-labelledby="topologies-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="topologies-h">Five ways to shape the hierarchy</h2>
+        <p>The chain of trust can start outside the Micro CA, typically at an offline enterprise root, or at an isolated local root where operations justify it.</p>
+      </div>
+      <div class="options">
+        <article class="option">
+          <h3>Enterprise-rooted</h3>
+          <p>A shared enterprise trust anchor with centralised governance. Regional or site Micro CAs issue to devices beneath it.</p>
+          <p class="meta"><strong>Chain:</strong> offline enterprise root, regional or site Micro CA, device</p>
+        </article>
+        <article class="option">
+          <h3>Locally anchored</h3>
+          <p>An air-gapped, stand-alone or sovereign trust island. The site distributes its own trust anchor locally.</p>
+          <p class="meta"><strong>Chain:</strong> isolated local root, Micro CA, assets</p>
+        </article>
+        <article class="option">
+          <h3>Cascading</h3>
+          <p>Delegated control across complex supply chains, plants or fleets. Each level delegates to the one below it.</p>
+          <p class="meta"><strong>Chain:</strong> enterprise root, region, factory, line or vehicle domain, device</p>
+        </article>
+        <article class="option">
+          <h3>Central signing</h3>
+          <p>The issuing key stays in strictly centralised custody. The site checks each request and forwards it, so signing needs connectivity at that moment.</p>
+          <p class="meta"><strong>Chain:</strong> device CSR, edge registration, central signer, certificate returned</p>
+        </article>
+        <article class="option">
+          <h3>Edge-generated subordinate key</h3>
+          <p>Local signing autonomy without exporting a CA private key. The Micro CA creates its key pair on site and the parent approves its CSR.</p>
+          <p class="meta"><strong>Chain:</strong> local key pair, CSR approved by parent, subordinate CA certificate</p>
+        </article>
+        <div class="option--note">
+          <p>Every subordinate has its own key pair and is constrained by basicConstraints, pathLenConstraint, keyUsage and issuer policy. No signing key is replicated between sites. The root above them can be run on <a href="enterprise-pki.html">Enterprise PKI</a>.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:clamp(3.5rem,7vw,6rem)">
+        <div class="section-head">
+          <h2 id="footprint-h">Form factors and footprint</h2>
+          <p>Micro CA is packaged as a native service, a virtual appliance, an OCI container or a Kubernetes deployment, on x86_64 or supported ARM64 industrial hardware.</p>
+        </div>
+        <div class="panel">
+          <div class="table-scroll">
+            <table class="table" aria-labelledby="footprint-h">
+              <thead><tr><th scope="col">Illustrative footprint</th><th scope="col">Indicative sizing</th><th scope="col">Operational notes</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Compact single node</th><td data-label="Indicative sizing">2 vCPU, 2 to 4 GB memory, about 8 to 16 GB persistent storage</td><td data-label="Operational notes">Benchmark CPU, storage and crypto provider first</td></tr>
+                <tr><th scope="row">Site container</th><td data-label="Indicative sizing">2 vCPU, about 4 GB memory, about 16 GB durable storage</td><td data-label="Operational notes">Secure token volume and persistent issuance journal, with hardened container controls</td></tr>
+                <tr><th scope="row">Higher-throughput site</th><td data-label="Indicative sizing">4 or more vCPU, 8 GB or more memory, an external persistent data service</td><td data-label="Operational notes">Measure issuance rate, parallel CSRs, CRL growth, re-enrolment and availability</td></tr>
+                <tr><th scope="row">Industrial gateway, ARM</th><td data-label="Indicative sizing">Hardware dependent, on a supported ARM64 or x86_64 build</td><td data-label="Operational notes">Confirm library portability, secure clock, PKCS#11 provider and post-quantum overhead</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="figure-note">Sizing examples only. Requirements vary with signing algorithms, event logging, TLS concurrency, storage, key provider and local status services. Benchmark with a realistic workload before production commitments.</p>
+        </div>
+        <p class="figure-note" style="max-width:46rem">The intended use is hundreds or thousands of locally managed certificates per site. Throughput cannot be inferred from inventory size. A small site can use a single-writer embedded datastore. Several active issuing nodes need coordinated durable state and unique serial numbers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flush">
+    <div class="wrap">
+
+      <div class="row" id="enrolment">
+        <div class="row-copy">
+          <h2>Enrol devices where they are built and installed.</h2>
+          <p>Modern devices enrol over EST, SCEP or a REST API and get a certificate signed on site. The device creates and keeps its own private key. Only a CSR or public key travels.</p>
+          <p>Constrained devices can enrol through an MQTT adapter that feeds the same issuing core. MQTT is the transport, not an enrolment protocol, so a defined bootstrap identity is still required.</p>
+          <p>On a production line, an authorised batch issues certificates by lot, serial number or ECU type, with a signed receipt for each one.</p>
+        </div>
+        <div class="panel">
+          <h3>Local enrolment, step by step</h3>
+          <ol class="steps">
+            <li><strong>Bootstrap</strong><span>The device starts with a manufacturer or enterprise identity, a token or attestation material.</span></li>
+            <li><strong>Request</strong><span>It generates its own key pair and submits a CSR.</span></li>
+            <li><strong>Check</strong><span>The site validates identity, proof of possession and the requested attributes.</span></li>
+            <li><strong>Sign</strong><span>The local signer issues under its delegated policy and returns the chain.</span></li>
+            <li><strong>Record</strong><span>The event is written to the local journal, then synced to the centre.</span></li>
+            <li><strong>Enforce</strong><span>The application or gateway enforces the certificate and its policy.</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="row row--flip" id="disconnected">
+        <div class="row-copy">
+          <h2>Keep issuing when the link is down.</h2>
+          <p>The central governance service does not need to be online for every local issuance. Each site holds a signed policy that says what it may issue, to which devices, for how long and how many.</p>
+          <p>While disconnected, the centre shows the last contact and queues its own actions until the site is reachable. Local autonomy is never open-ended: it is bounded by the lease, the quotas and the expiry ceilings in that policy.</p>
+        </div>
+        <div class="panel">
+          <h3>What bounds a disconnected site</h3>
+          <ul class="ruled">
+            <li><strong>Policy lease</strong><span>A signed, versioned policy bundle with anti-rollback protection and an offline expiry</span></li>
+            <li><strong>Quotas</strong><span>Per-site issuance quotas, expiry ceilings and emergency authority limits</span></li>
+            <li><strong>Journal</strong><span>A durable local record of issuance, renewal, revocation, policy changes and key use</span></li>
+            <li><strong>Sync</strong><span>Event IDs, sequence numbers, acknowledgements and idempotent replay</span></li>
+            <li><strong>Recovery</strong><span>Signed, encrypted state is restored, then serials, duplicates and revoked identities are reconciled</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row" id="legacy">
+        <div class="row-copy">
+          <h2>Protect legacy OT devices without replacing them.</h2>
+          <p>Older PLCs, serial devices, instruments and medical or retail equipment may not support modern TLS, EST or adequate key storage. A protocol gateway for legacy devices speaks their own protocol on one side and presents a strong, authenticated identity on the other.</p>
+          <p>The gateway binds a physical port, device serial, plant asset ID and network zone to a logical identity, and applies allowlists, segmentation and rate limits per device. It sits outside the CA signing boundary.</p>
+        </div>
+        <figure class="panel">
+          <svg class="dg" viewBox="0 0 440 274" role="img" aria-labelledby="gw-dg-title gw-dg-desc">
+            <title id="gw-dg-title">A protocol gateway between legacy devices and an upstream service</title>
+            <desc id="gw-dg-desc">Legacy PLCs, instruments and serial devices connect to a protocol gateway over their own protocols, such as Modbus, OPC UA or serial. The gateway maps identities and applies policy, then connects to a cloud, IoT gateway or enterprise system over authenticated TLS or mutual TLS.</desc>
+            <rect class="dg-box" x="70" y="10" width="300" height="52" rx="6"/>
+            <text x="220" y="32">Upstream service</text>
+            <text class="dg-sub" x="220" y="49">cloud, IoT gateway or enterprise system</text>
+            <path class="dg-line" d="M220 62v52"/>
+            <text class="dg-sub dg-start" x="236" y="92">TLS or mTLS, authenticated</text>
+            <rect class="dg-box" x="70" y="114" width="300" height="56" rx="6"/>
+            <text x="220" y="138">Protocol gateway</text>
+            <text class="dg-sub" x="220" y="156">identity mapping, allowlists, rate limits</text>
+            <path class="dg-dash" d="M220 170v52"/>
+            <text class="dg-sub dg-start" x="236" y="200">Modbus, OPC UA, serial</text>
+            <g class="dg-leaf">
+              <rect x="169" y="228" width="14" height="14"/><rect x="191" y="228" width="14" height="14"/><rect x="213" y="228" width="14" height="14"/><rect x="235" y="228" width="14" height="14"/><rect x="257" y="228" width="14" height="14"/>
+            </g>
+            <text class="dg-sub" x="220" y="262">legacy PLCs, instruments and serial devices</text>
+          </svg>
+          <figcaption class="figure-note">The dashed hop stays on the device's own protocol. The gateway does not make that hop end-to-end encrypted, and it does not make a legacy device post-quantum capable.</figcaption>
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--tint" id="capabilities" aria-labelledby="capabilities-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="capabilities-h">Capabilities</h2>
+        <p>A compact local issuing authority, with policy, inventory and audit held centrally.</p>
+      </div>
+      <dl class="spec">
+        <div>
+          <dt>Enrolment</dt>
+          <dd>EST, SCEP, a REST API over HTTPS, a secure MQTT enrolment adapter and controlled manufacturing batch enrolment. All of them feed one issuing core.</dd>
+        </div>
+        <div>
+          <dt>Lifecycle</dt>
+          <dd>Issue, renew, replace, revoke and archive certificates, inspect chains, publish status where configured and reconcile fleet and device state.</dd>
+        </div>
+        <div>
+          <dt>Profiles</dt>
+          <dd>Short-lived or long-lived certificates by device cohort, with SAN, EKU, algorithm, policy OID and validity controls. Profiles are versioned and written centrally.</dd>
+        </div>
+        <div>
+          <dt>Key protection</dt>
+          <dd>The packaged SoftHSM option is a PKCS#11 software key store for sites whose risk posture permits software custody. It does not give the tamper resistance of a physical HSM, TPM or secure element. External HSMs, KMS providers, secure enclaves and trusted execution environments connect through an SDK and API. High-impact issuers should use hardware-backed keys where policy requires.</dd>
+        </div>
+        <div>
+          <dt>Central governance</dt>
+          <dd>ConfidentIQ SaaS governance holds the registry of tenants, regions, plants, sites and issuers, the chain-of-trust views, certificate inventory, operator roles, approval policies, signed commands, alerts and dashboards. Many separate trust zones are administered from one service, and no edge node shares a CA signing key.</dd>
+        </div>
+        <div>
+          <dt>Central issuance</dt>
+          <dd>Where the issuing key must stay central, the site forwards a device CSR to an external issuing CA and returns the certificate. This pattern does not sign locally during a disconnection. Device private keys stay out of the central service in every pattern.</dd>
+        </div>
+        <div>
+          <dt>Batch enrolment</dt>
+          <dd>Each station obtains a device-origin CSR or hardware attestation and confirms line entitlement. Certificate lineage is attached to the central inventory, and failed programming is reconciled so no certificate is orphaned and no key is duplicated.</dd>
+        </div>
+        <div>
+          <dt>Cloud IoT onboarding</dt>
+          <dd>Issuance is coordinated with AWS IoT Core certificate registration, policy attachment and Thing association, and with Azure IoT Hub and DPS device registration. A certificate revoked at the CA does not remove cloud access until the matching cloud action runs, so the workflow states when each one happens.</dd>
+        </div>
+        <div>
+          <dt>Site offboarding</dt>
+          <dd>Decommissioning a site is a coordinated sequence: halt issuance, lock or destroy keys under governed procedure, revoke the subordinate CA at its parent, distribute status and disable the affected cloud and gateway identities. Revocation is not instant across disconnected applications. It depends on CRL and OCSP distribution, cache lifetimes and whether relying parties check.</dd>
+        </div>
+        <div>
+          <dt>Crypto agility</dt>
+          <dd>One profile framework covers RSA and ECDSA, ML-DSA certificate signatures in qualified environments, and parallel or compatible hybrid credentials during transition. ML-KEM is for key establishment, not certificate signing. Interoperability is a property of the whole communication path, not only the issuing CA. See <a href="post-quantum.html">post-quantum cryptography</a>.</dd>
+        </div>
+        <div>
+          <dt>Attribute certificates</dt>
+          <dd>RFC 5755 attribute certificates carry an authorisation, such as a role, a device class or a time-bound permission on one production cell, linked to a holder identity. They are separate from identity certificates, and the relying application checks both.</dd>
+        </div>
+        <div>
+          <dt>Branch and access</dt>
+          <dd>Certificates for branch gateways, zero trust network access agents and application gateways.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="industries" aria-labelledby="industries-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="industries-h">Industries</h2>
+      </div>
+      <dl class="spec">
+        <div>
+          <dt>Manufacturing</dt>
+          <dd>Certificates for robot controllers, PLCs, industrial sensors, engineering terminals and production stations, segmented by plant, line or vendor. Enrolment can bind serial and lot traceability to each identity.</dd>
+        </div>
+        <div>
+          <dt>Retail and franchise networks</dt>
+          <dd>Store-local certificates for tills, kiosks, scanners, inventory systems, payment-connected devices and service gateways. Per-store subordinate policies support fast device replacement under central governance.</dd>
+        </div>
+        <div>
+          <dt>Automotive</dt>
+          <dd>ECU personalisation, vehicle gateways, telematics, connected service identity, supplier components, test environments and fleet lifecycle tracking. Specific V2X ecosystems may need their own credential and privacy profiles.</dd>
+        </div>
+        <div>
+          <dt>Enterprise branch and zero trust access</dt>
+          <dd>Short-duration certificates for access agents, branch gateways, workload-to-workload mutual TLS and site connectors, feeding conditional access and device posture systems.</dd>
+        </div>
+        <div>
+          <dt>Energy and utilities</dt>
+          <dd>Substations, distributed energy assets, remote oil and gas installations, smart meters, field gateways and constrained OT zones that need bounded local autonomy.</dd>
+        </div>
+        <div>
+          <dt>Healthcare</dt>
+          <dd>Clinical equipment, imaging, diagnostic gateways and medical-device onboarding, with trust scoped to the facility and mediation for legacy interfaces.</dd>
+        </div>
+        <div>
+          <dt>Logistics and transport</dt>
+          <dd>Warehouses, cold-chain monitoring, asset tracking, field terminals, transit depots and sensor gateways with intermittent connectivity.</dd>
+        </div>
+      </dl>
+
+      <div style="margin-top:clamp(3rem,6vw,5rem)">
+        <h3 id="standards-h" style="margin-bottom:1.1rem">Standards it follows</h3>
+        <ul class="terms" aria-labelledby="standards-h">
+          <li>X.509 and CRL (RFC 5280)</li>
+          <li>EST (RFC 7030)</li>
+          <li>SCEP (RFC 8894)</li>
+          <li>OCSP (RFC 6960)</li>
+          <li>Attribute certificates (RFC 5755)</li>
+          <li>PKCS#11</li>
+          <li>NIST FIPS 203, 204, 205</li>
+        </ul>
+        <p class="figure-note">Supported combinations of endpoint protocols, algorithms, key providers and cloud integrations depend on the selected configuration and the target device ecosystem.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="talk-h">
+    <div class="wrap">
+      <h2 id="talk-h">Tell us about your sites.</h2>
+      <p>Say how many locations you run, what devices they hold and how often the link drops, and we will reply by email.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="contact.html">Talk to us</a>
+        <a class="btn btn-secondary" href="mailto:hello@confidentiq.com">hello@confidentiq.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="ConfidentIQ home">
+          <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
+          <span>ConfidentIQ</span>
+        </a>
+        <p>The trust layer for regulated enterprises.</p>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="ivip.html">ConfidentIQ IVIP</a></li>
+          <li><a href="enterprise-pki.html">Enterprise PKI</a></li>
+          <li><a href="micro-ca.html">Micro CA</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="post-quantum.html">Post-quantum cryptography</a></li>
+          <li><a href="solutions.html#outages">Certificate outages</a></li>
+          <li><a href="solutions.html#sovereign">Air-gapped and sovereign PKI</a></li>
+          <li><a href="solutions.html#devices">Device and IoT identity</a></li>
+          <li><a href="solutions.html#ai-agents">AI agent identity</a></li>
+          <li><a href="solutions.html#industries">By industry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Services and resources</h2>
+        <ul>
+          <li><a href="services.html">Professional services</a></li>
+          <li><a href="services.html#managed">Managed PKI</a></li>
+          <li><a href="resources.html">White papers and guides</a></li>
+          <li><a href="resources.html#glossary">Glossary</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="company.html">About ConfidentIQ</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a></li>
+          <li><a href="privacy.html">Privacy notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ConfidentIQ. All rights reserved.</p>
+      <p>This site sets no cookies. The contact form sends what you enter to us by email.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Files that may be over the pre-commit size limit because they cannot be split.
+# One extended regex per line, matched against the repository-relative path.
+# Each page of this site is one hand-written HTML file. There is no build step and no includes,
+# so a long product page cannot be divided without changing how the site is served.
+^[a-z0-9-]+\.html$

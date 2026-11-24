@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enterprise PKI - ConfidentIQ</title>
+<meta name="description" content="Enterprise PKI from ConfidentIQ: a policy-driven certificate and attribute authority platform. Offline root, online issuing CAs, enrolment through REST, ACME, EST and SCEP, CRL and OCSP, HSM-protected signing, customer-hosted, SaaS or air-gapped.">
+<link rel="canonical" href="https://www.confidentiq.com/enterprise-pki.html">
+<meta property="og:title" content="Enterprise PKI - ConfidentIQ">
+<meta property="og:description" content="A policy-driven certificate and attribute authority platform, run on your machines, on ours, or fully air-gapped.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.confidentiq.com/enterprise-pki.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="components.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html" aria-label="ConfidentIQ home">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
+      <span>ConfidentIQ</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li class="has-menu">
+          <a href="index.html#offerings" class="is-current">Products</a>
+          <div class="submenu">
+            <a href="ivip.html"><strong>ConfidentIQ IVIP</strong><span>Identity visibility and intelligence</span></a>
+            <a href="enterprise-pki.html" aria-current="page"><strong>Enterprise PKI</strong><span>Certificate and attribute authority</span></a>
+            <a href="micro-ca.html"><strong>Micro CA</strong><span>Local issuance for sites and fleets</span></a>
+          </div>
+        </li>
+        <li class="has-menu">
+          <a href="solutions.html">Solutions</a>
+          <div class="submenu submenu--two">
+            <a href="post-quantum.html"><strong>Post-quantum cryptography</strong><span>Inventory, rank and migrate in stages</span></a>
+            <a href="solutions.html#outages"><strong>Certificate outages</strong><span>See expiry early and renew automatically</span></a>
+            <a href="solutions.html#sovereign"><strong>Air-gapped and sovereign PKI</strong><span>Keep the root and the data where rules require</span></a>
+            <a href="solutions.html#devices"><strong>Device and IoT identity</strong><span>Certificates issued where devices are</span></a>
+            <a href="solutions.html#ai-agents"><strong>AI agent identity</strong><span>An owner and a limit for every agent</span></a>
+            <a href="solutions.html#evidence"><strong>Audit evidence</strong><span>Records an auditor can read</span></a>
+            <a href="solutions.html#industries"><strong>By industry</strong><span>Finance, manufacturing, energy and more</span></a>
+            <a href="solutions.html"><strong>All solutions</strong><span>Start from the problem you have</span></a>
+          </div>
+        </li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li class="has-menu">
+          <a href="company.html">Company</a>
+          <div class="submenu submenu--right">
+            <a href="company.html"><strong>About ConfidentIQ</strong><span>Who we are and what we commit to</span></a>
+            <a href="contact.html"><strong>Contact us</strong><span>Talk to the team that builds it</span></a>
+            <a href="privacy.html"><strong>Privacy notice</strong><span>What this site collects</span></a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch theme" hidden>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="contact.html">Talk to us</a>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav class="menu-links" aria-label="Main, small screens">
+          <p class="menu-group">Products</p>
+          <a href="ivip.html">ConfidentIQ IVIP</a>
+          <a href="enterprise-pki.html">Enterprise PKI</a>
+          <a href="micro-ca.html">Micro CA</a>
+          <p class="menu-group">Solutions</p>
+          <a href="post-quantum.html">Post-quantum cryptography</a>
+          <a href="solutions.html#outages">Certificate outages</a>
+          <a href="solutions.html#sovereign">Air-gapped and sovereign PKI</a>
+          <a href="solutions.html#devices">Device and IoT identity</a>
+          <a href="solutions.html#ai-agents">AI agent identity</a>
+          <a href="solutions.html#evidence">Audit evidence</a>
+          <a href="solutions.html">All solutions</a>
+          <p class="menu-group">Services and resources</p>
+          <a href="services.html">Professional services</a>
+          <a href="resources.html">Resources</a>
+          <p class="menu-group">Company</p>
+          <a href="company.html">About ConfidentIQ</a>
+          <a href="contact.html">Contact us</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Your trust boundary, your choice.</h1>
+        <p class="lead">Enterprise PKI is a policy-driven certificate and attribute authority platform. It manages root and issuing CAs, policy-controlled enrolment, certificate lifecycle, status services and protected signing, on your machines, on ours, or fully <span style="white-space:nowrap">air-gapped</span>.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="contact.html">Talk to us</a>
+          <a class="btn btn-secondary" href="#deploy">See deployment options <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        </div>
+      </div>
+      <figure class="panel">
+        <svg class="dg" viewBox="0 0 440 456" role="img" aria-labelledby="epki-dg-title epki-dg-desc">
+          <title id="epki-dg-title">A certificate request passing through four planes</title>
+          <desc id="epki-dg-desc">Requests from servers, devices, users and pipelines enter the enrolment plane through the portal, REST API, ACME, EST or SCEP. The policy plane applies profiles, name rules and approvals. The signing plane signs only after authorisation, using a key provider such as an HSM or KMS that holds the keys. Status publishing serves CRL and OCSP to relying parties, apart from signing.</desc>
+          <text class="dg-sub" x="220" y="14">servers, devices, users, pipelines</text>
+          <g class="dg-leaf">
+            <rect x="169" y="24" width="14" height="14"/><rect x="191" y="24" width="14" height="14"/><rect x="213" y="24" width="14" height="14"/><rect x="235" y="24" width="14" height="14"/><rect x="257" y="24" width="14" height="14"/>
+          </g>
+          <path class="dg-line" d="M220 38v22M220 116v24M220 196v24M220 304v24M220 384v22"/>
+
+          <rect class="dg-box" x="8" y="60" width="424" height="56" rx="6"/>
+          <text x="220" y="84">Enrolment plane</text>
+          <text class="dg-sub" x="220" y="102">portal, REST API, ACME, EST, SCEP</text>
+
+          <rect class="dg-box" x="8" y="140" width="424" height="56" rx="6"/>
+          <text x="220" y="164">Policy plane</text>
+          <text class="dg-sub" x="220" y="182">profiles, name rules, approvals</text>
+
+          <rect class="dg-box" x="8" y="220" width="424" height="84" rx="6"/>
+          <text x="140" y="258">Signing plane</text>
+          <text class="dg-sub" x="140" y="276">signs only after authorisation</text>
+          <rect class="dg-fence" x="278" y="232" width="140" height="60" rx="6"/>
+          <text x="348" y="258">Key provider</text>
+          <text class="dg-sub" x="348" y="276">HSM or KMS</text>
+
+          <rect class="dg-box" x="8" y="328" width="424" height="56" rx="6"/>
+          <text x="220" y="352">Status publishing</text>
+          <text class="dg-sub" x="220" y="370">CRL and OCSP, served apart from signing</text>
+
+          <g class="dg-leaf">
+            <rect x="169" y="412" width="14" height="14"/><rect x="191" y="412" width="14" height="14"/><rect x="213" y="412" width="14" height="14"/><rect x="235" y="412" width="14" height="14"/><rect x="257" y="412" width="14" height="14"/>
+          </g>
+          <text class="dg-sub" x="220" y="446">relying parties check status</text>
+        </svg>
+        <figcaption class="figure-note">Every request passes one policy pipeline before anything is signed. CA private keys stay inside the key provider.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="domains-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="domains-h">Supported identity and trust domains</h2>
+        <p>One authority decides who or what may obtain a credential, what it may contain, who approves it and where its private key may live.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="table">
+          <thead><tr><th scope="col">Identity or application</th><th scope="col">Common certificate use</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Applications and workloads</th><td>Web and API TLS, mutual TLS, service mesh, database authentication, workload identity</td></tr>
+            <tr><th scope="row">Workforce and endpoints</th><td>Client authentication, Wi-Fi and 802.1X, VPN, endpoint and device authentication, S/MIME email</td></tr>
+            <tr><th scope="row">Infrastructure</th><td>Network appliances, load balancers, internal services, DevOps runners and gateways</td></tr>
+            <tr><th scope="row">Software supply chain</th><td>Code-signing and artefact-signing identities with controlled key custody</td></tr>
+            <tr><th scope="row">Industrial, IoT and edge</th><td>Device onboarding, equipment and sensor authentication, plant-level trust domains</td></tr>
+            <tr><th scope="row">Automotive and connected mobility</th><td>ECU, charger, gateway and vehicle-service credentials, with hierarchical regional authorities</td></tr>
+            <tr><th scope="row">Authorisation and agent ecosystems</th><td>Attribute certificates for qualifying authorisation uses, and credentials for agent and tool access</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="deploy" aria-labelledby="deploy-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="deploy-h">Keep the root where you decide.</h2>
+        <p>Enterprise PKI separates the trust hierarchy from the place its control plane and serving workloads run. The root can remain offline even when registration, online issuance and status publication all run in a cloud environment.</p>
+      </div>
+      <div class="options">
+        <article class="option">
+          <h3>Air-gapped root, local issuing CAs</h3>
+          <p>The root sits in an isolated environment you control. Issuing CAs run locally with a local HSM, with optional offline intermediates.</p>
+          <p class="meta"><strong>Best fit:</strong> regulated enterprises, OT and sovereign environments</p>
+        </article>
+        <article class="option">
+          <h3>Fully customer-hosted</h3>
+          <p>An offline or approved online root. Issuing, database, OCSP, CRL and recovery run on-premises or in private cloud.</p>
+          <p class="meta"><strong>Best fit:</strong> enterprises that need end-to-end residency</p>
+        </article>
+        <article class="option">
+          <h3>SaaS with your own root</h3>
+          <p>Your offline root, or a trust anchor you delegate, authorises a regional SaaS issuing stack with tenant isolation.</p>
+          <p class="meta"><strong>Best fit:</strong> hybrid governance with cloud operations</p>
+        </article>
+        <article class="option">
+          <h3>SaaS with a hosted root</h3>
+          <p>A protected root hosted in your region under defined controls, with online CA services and protected key custody. Used only where your governance permits it.</p>
+          <p class="meta"><strong>Best fit:</strong> organisations that put platform agility first</p>
+        </article>
+        <article class="option">
+          <h3>Hybrid, federated or managed</h3>
+          <p>Root custody sits with you, with ConfidentIQ, or is split by tier. Your sites combine with centrally governed or SaaS authority tiers.</p>
+          <p class="meta"><strong>Best fit:</strong> multi-country companies and distributed manufacturers</p>
+        </article>
+        <div class="option--note">
+          <p>Any of these can be operated for you. With <a href="services.html#managed">managed PKI</a>, our team runs the day-to-day work under a documented responsibility agreement, and you keep policy authority, business ownership and visibility.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flush">
+    <div class="wrap">
+
+      <div class="row" id="enrolment">
+        <div class="row-copy">
+          <h2>Certificates through APIs and protocols, not tickets.</h2>
+          <p>One policy pipeline applies across the portal, the API and every enrolment protocol. A protocol adapter establishes who is asking, policy rules constrain what the certificate may contain, approval routes apply where mandated, and only then does the signing worker call the key provider.</p>
+          <p>Terraform providers, Ansible roles and CI/CD workflows drive issuance as code. Teams and Slack carry notifications and pending approvals, and each action taken there is re-validated against identity, entitlements and current CA state.</p>
+          <p>Approved AI assistants can use an optional MCP interface to inspect inventory, explain lifecycle risks and prepare requests. High-impact actions still need an authenticated caller, per-tool authorisation, deterministic policy evaluation and human approval. A conversational interface never receives CA private keys or an unrestricted signing function.</p>
+        </div>
+        <div class="panel">
+          <h3>Entry points</h3>
+          <ul class="ruled">
+            <li><strong>REST API and SDK</strong><span>CSR-based issuance, approval, retrieval, inventory, revocation and renewal</span></li>
+            <li><strong>ACME (RFC 8555)</strong><span>Automated server TLS and workload enrolment, with account and challenge policies</span></li>
+            <li><strong>EST (RFC 7030)</strong><span>Enrolment and re-enrolment for network, device and embedded environments</span></li>
+            <li><strong>SCEP (RFC 8894)</strong><span>Legacy device, MDM, network and appliance enrolment with policy restrictions</span></li>
+            <li><strong>Microsoft ecosystems</strong><span>AD and Entra-centred administration, AD CS and auto-enrolment through connectors</span></li>
+            <li><strong>CMP and CMC</strong><span>Validated adapters for specialised enterprise and device estates</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row row--flip" id="custody">
+        <div class="row-copy">
+          <h2>Signing keys stay inside the provider you approve.</h2>
+          <p>Signing paths are small and independently auditable, with explicit boundaries between administrators, registration, cryptographic operations and publication. Signing components enforce the selected profile and call the key provider only after authorisation.</p>
+          <p>Raw root and issuer private keys are never exposed to application services. Software-backed keys are available only where the risk tier of the CA allows them.</p>
+        </div>
+        <div class="panel">
+          <h3>Key custody</h3>
+          <ul class="ruled">
+            <li><strong>HSM integration</strong><span>PKCS#11 or native vendor SDK, mechanisms verified per device, firmware and version</span></li>
+            <li><strong>Custody options</strong><span>Customer-controlled HSM, network HSM, cloud HSM or KMS, and approved software-backed keys</span></li>
+            <li><strong>Key lifecycle</strong><span>Creation, activation, rotation, backup, restore and destruction, documented per custody model</span></li>
+            <li><strong>Dual control</strong><span>HSM partition boundaries, least-privilege service accounts and quorum control</span></li>
+            <li><strong>FIPS configurations</strong><span>Crypto policy validation for FIPS-certified operating configurations where required</span></li>
+          </ul>
+          <p class="figure-note">FIPS certification attaches to the validated HSM module and its operating mode, not to Enterprise PKI.</p>
+        </div>
+      </div>
+
+      <div class="row" id="revocation">
+        <div class="row-copy">
+          <h2>Revocation that works at enterprise scale.</h2>
+          <p>A certificate is trustworthy only while its status remains valid. Enterprise PKI publishes current, signed revocation information and answers status checks without exposing CA administrative privileges.</p>
+          <p>CRLs can be issued on demand for an emergency, or on a schedule with nextUpdate validity, retry policy and distribution monitoring. Full and optional delta CRLs, partitioning and distribution points follow the scale of each CA. Root CRLs can be pre-staged for disconnected trust anchors.</p>
+        </div>
+        <div class="panel">
+          <div class="table-scroll">
+            <table class="table" aria-label="OCSP modes and typical use">
+              <thead><tr><th scope="col">OCSP mode</th><th scope="col">Typical use</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Direct or CA-connected</th><td>An authorised responder checks issuer-backed status in an isolated status workflow</td></tr>
+                <tr><th scope="row">Delegated signing</th><td>The responder uses its own profiled, authorised OCSP responder certificate</td></tr>
+                <tr><th scope="row">Pre-produced responses</th><td>High-volume, low-latency delivery with governed freshness windows</td></tr>
+                <tr><th scope="row">Responder pool</th><td>Regional or site responders backed by status feeds, with optional CDN distribution</td></tr>
+                <tr><th scope="row">Offline enclave</th><td>Locally distributed CRLs or locally hosted status services with no WAN dependency</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="figure-note">Response freshness, nonce handling, cache behaviour and fail-open or fail-closed decisions must be validated against each relying-party ecosystem.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--tint" id="capabilities" aria-labelledby="capabilities-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="capabilities-h">Capabilities</h2>
+        <p>Trust-anchor management, issuance and lifecycle automation, policy and evidence, and operational insight in one platform.</p>
+      </div>
+      <dl class="spec">
+        <div>
+          <dt>CA hierarchy</dt>
+          <dd>A policy-governed chain from a self-signed root through multiple depths of subordinate and issuing CAs, aligned to organisation, region, business unit, plant or tenant. Depth is governed by profile policy, X.509 path-length constraints and application compatibility, not by a product limit.</dd>
+        </div>
+        <div>
+          <dt>Offline root operations</dt>
+          <dd>The root needs no inbound network connection and no always-on service. Subordinate CSRs and signed CA certificates move on validated, controlled media or one-way transfer, and root CRLs are generated at scheduled or emergency ceremonies.</dd>
+        </div>
+        <div>
+          <dt>CA ceremonies</dt>
+          <dd>Root and CA ceremonies with quorum, approvals, witnesses, split responsibilities, key archival policy and documented evidence. CA creation, import and managed rollover are covered.</dd>
+        </div>
+        <div>
+          <dt>Certificate profiles</dt>
+          <dd>Template-driven enrolment with allowed subjects and SANs, key lengths, EKUs, issuance periods, proof of possession and requester identity checks. Every certificate, request and decision is traceable to the policy version that produced it.</dd>
+        </div>
+        <div>
+          <dt>Certificate lifecycle</dt>
+          <dd>Renewal, rekey, replacement, revocation and decommissioning, with suspend or hold where the certificate and relying-party policy support it.</dd>
+        </div>
+        <div>
+          <dt>Attribute certificates</dt>
+          <dd>X.509 attribute certificates under RFC 5755, issued by an Attribute Authority with your own templates, approvals, expiry and revocation rules. They carry signed roles or privileges, such as a time-bound maintenance role. An attribute certificate is not a drop-in replacement for an identity certificate: consumers must implement its validation, holder matching and status checks.</dd>
+        </div>
+        <div>
+          <dt>CPS workflow</dt>
+          <dd>Generate a structured Certificate Practice Statement draft from approved controls, or parse a supplied CPS into candidate profiles and a list of gaps. Evidence-linked diffs show what is supported, missing or inconsistent. AI-assisted drafting speeds up documentation but cannot establish conformance, so the final text stays subject to expert review and your approval.</dd>
+        </div>
+        <div>
+          <dt>Access control</dt>
+          <dd>Single sign-on through Microsoft Entra ID, on-premises AD federation or Google, and local accounts with configurable MFA. Definable roles with granular scopes, separation of duties, maker-checker approval and approval thresholds for privileged actions.</dd>
+        </div>
+        <div>
+          <dt>Audit and evidence</dt>
+          <dd>Immutable or externally forwarded audit logs, with event lineage across request, policy, approver, signer, inventory, publication and renewal.</dd>
+        </div>
+        <div>
+          <dt>Dashboards and reports</dt>
+          <dd>Certificates by issuer, application, algorithm, region, owner and expiry band. Enrolment success and error rates, CA validity and key provider health, CRL freshness and OCSP latency, approvals and policy drift. Predictive views flag likely expiry incidents and remain explainable operator aids, not autonomous decisions.</dd>
+        </div>
+        <div>
+          <dt>Isolation and residency</dt>
+          <dd>Control-plane, issuance, audit and certificate data can be scoped to organisation, tenant, business unit and region. Options include tenant-specific encryption keys, isolated databases, isolated CA instances, private network connectivity and jurisdiction-bound backup.</dd>
+        </div>
+        <div>
+          <dt>Availability and recovery</dt>
+          <dd>Load-balanced enrolment APIs, scalable workers and independently served OCSP and CRL endpoints, with lease controls and idempotency to prevent duplicate issuance. Recovery uses encrypted backups, protected key restoration and recovery drills. Offline roots are recovered through ceremonies, never reactivated by automation.</dd>
+        </div>
+        <div>
+          <dt>Crypto agility</dt>
+          <dd>RSA and ECDSA remain available under explicit policy. Post-quantum signing profiles consider ML-DSA (FIPS 204) and SLH-DSA (FIPS 205) in compatible X.509 environments. ML-KEM (FIPS 203) is a key-establishment primitive, not a CA signature algorithm. Hybrid X.509 formats are not universally standardised, so each production profile needs explicit ecosystem validation. See <a href="post-quantum.html">post-quantum cryptography</a>.</dd>
+        </div>
+        <div>
+          <dt>Sites and device fleets</dt>
+          <dd>Regional or site-level issuing tiers can sit under a central root, with batch enrolment for manufacturing and policy that defines how much a disconnected site may issue. For a small CA at the plant, the store or the fleet, see <a href="micro-ca.html">Micro CA</a>.</dd>
+        </div>
+        <div>
+          <dt>Licence models</dt>
+          <dd>Per deployment, by certificate volume, metered, per enrolled device, or a combined enterprise agreement. Terms are set in a proposal after requirements and volume discovery.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="standards" aria-labelledby="standards-h">
+    <div class="wrap split">
+      <div class="split-copy">
+        <h2 id="standards-h">Standards it follows</h2>
+        <p>Enterprise PKI follows the published specifications for certificates, revocation, enrolment and attribute certificates.</p>
+        <p>Following a standard is not a certification, and it does not guarantee that every relying party interoperates. Verified protocol interoperability, approved HSM mechanisms and post-quantum profiles are confirmed for each customer scope.</p>
+      </div>
+      <ul class="terms" aria-label="Standards and technical references">
+        <li>X.509 and CRL (RFC 5280)</li>
+        <li>OCSP (RFC 6960)</li>
+        <li>EST (RFC 7030)</li>
+        <li>ACME (RFC 8555)</li>
+        <li>SCEP (RFC 8894)</li>
+        <li>Attribute certificates (RFC 5755)</li>
+        <li>PKCS#11</li>
+        <li>NIST FIPS 203, 204, 205</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="talk-h">
+    <div class="wrap">
+      <h2 id="talk-h">Bring us your trust model.</h2>
+      <p>Tell us where your root must live, what you issue today and which rules apply, and we will reply by email.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="contact.html">Talk to us</a>
+        <a class="btn btn-secondary" href="mailto:hello@confidentiq.com">hello@confidentiq.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="ConfidentIQ home">
+          <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
+          <span>ConfidentIQ</span>
+        </a>
+        <p>The trust layer for regulated enterprises.</p>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="ivip.html">ConfidentIQ IVIP</a></li>
+          <li><a href="enterprise-pki.html">Enterprise PKI</a></li>
+          <li><a href="micro-ca.html">Micro CA</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="post-quantum.html">Post-quantum cryptography</a></li>
+          <li><a href="solutions.html#outages">Certificate outages</a></li>
+          <li><a href="solutions.html#sovereign">Air-gapped and sovereign PKI</a></li>
+          <li><a href="solutions.html#devices">Device and IoT identity</a></li>
+          <li><a href="solutions.html#ai-agents">AI agent identity</a></li>
+          <li><a href="solutions.html#industries">By industry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Services and resources</h2>
+        <ul>
+          <li><a href="services.html">Professional services</a></li>
+          <li><a href="services.html#managed">Managed PKI</a></li>
+          <li><a href="resources.html">White papers and guides</a></li>
+          <li><a href="resources.html#glossary">Glossary</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="company.html">About ConfidentIQ</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a></li>
+          <li><a href="privacy.html">Privacy notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ConfidentIQ. All rights reserved.</p>
+      <p>This site sets no cookies. The contact form sends what you enter to us by email.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
