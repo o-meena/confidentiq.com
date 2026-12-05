@@ -10,3 +10,5 @@ The public website for ConfidentIQ, served by GitHub Pages at https://www.confid
 - `CNAME` is the custom domain GitHub Pages serves.
 
 To change the site, edit the files and push to `main`. GitHub Pages redeploys within a minute.
+
+The repository also deploys to the Cloudflare Workers app `confidentiq-com`. `wrangler.jsonc` tells Cloudflare the app name and to serve this folder as static files, `_headers` sets the security headers (including the Content-Security-Policy that allows Web3Forms), and `.assetsignore` keeps repository-only files such as `README.md` and `CNAME` out of the published site.
