@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1524">
+<title>Post-quantum cryptography - A staged migration for the whole estate | ConfidentIQ</title>
+<meta name="description" content="ConfidentIQ inventories the cryptography in your applications, networks, devices, signing pipelines and certificates, ranks the risk, tests compatibility and migrates to quantum-safe algorithms in stages.">
+<link rel="canonical" href="https://www.confidentiq.com/post-quantum">
+<meta property="og:title" content="Post-quantum cryptography across the whole estate, in stages">
+<meta property="og:description" content="Inventory, risk ranking, compatibility testing and phased migration for applications, networks, devices, signing and certificates.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.confidentiq.com/post-quantum">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="layout.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="content.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-bar night">
+    <a class="brand" href="./" aria-label="ConfidentIQ home">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
+      <span>ConfidentIQ</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li class="has-menu">
+          <a href="./#offerings">Products</a>
+          <div class="submenu">
+            <a href="ivip"><strong>ConfidentIQ IVIP</strong><span>Identity visibility and intelligence</span></a>
+            <a href="enterprise-pki"><strong>Enterprise PKI</strong><span>Certificate and attribute authority</span></a>
+            <a href="micro-ca"><strong>Micro CA</strong><span>Local issuance for sites and fleets</span></a>
+          </div>
+        </li>
+        <li class="has-menu">
+          <a href="solutions" class="is-current">Solutions</a>
+          <div class="submenu submenu--two">
+            <a href="post-quantum" aria-current="page"><strong>Post-quantum cryptography</strong><span>Inventory, rank and migrate in stages</span></a>
+            <a href="solutions#outages"><strong>Certificate outages</strong><span>See expiry early and renew automatically</span></a>
+            <a href="solutions#sovereign"><strong>Air-gapped and sovereign PKI</strong><span>Keep the root and the data where rules require</span></a>
+            <a href="solutions#devices"><strong>Device and IoT identity</strong><span>Certificates issued where devices are</span></a>
+            <a href="solutions#ai-agents"><strong>AI agent identity</strong><span>An owner and a limit for every agent</span></a>
+            <a href="solutions#evidence"><strong>Audit evidence</strong><span>Records an auditor can read</span></a>
+            <a href="solutions#industries"><strong>By industry</strong><span>Finance, manufacturing, energy and more</span></a>
+            <a href="solutions"><strong>All solutions</strong><span>Start from the problem you have</span></a>
+          </div>
+        </li>
+        <li><a href="services">Services</a></li>
+        <li><a href="resources">Resources</a></li>
+        <li class="has-menu">
+          <a href="company">Company</a>
+          <div class="submenu submenu--right">
+            <a href="company"><strong>About ConfidentIQ</strong><span>Who we are and what we commit to</span></a>
+            <a href="contact"><strong>Contact us</strong><span>Talk to the team that builds it</span></a>
+            <a href="privacy"><strong>Privacy notice</strong><span>What this site collects</span></a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch theme" hidden>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="contact">Talk to us</a>
+      <details class="menu">
+        <summary><svg class="menu-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5.5h12"/><path d="M2 10.5h12"/></svg><span>Menu</span></summary>
+        <nav class="menu-links" aria-label="Main, small screens">
+          <p class="menu-group">Products</p>
+          <a href="ivip">ConfidentIQ IVIP</a>
+          <a href="enterprise-pki">Enterprise PKI</a>
+          <a href="micro-ca">Micro CA</a>
+          <p class="menu-group">Solutions</p>
+          <a href="post-quantum" aria-current="page">Post-quantum cryptography</a>
+          <a href="solutions#outages">Certificate outages</a>
+          <a href="solutions#sovereign">Air-gapped and sovereign PKI</a>
+          <a href="solutions#devices">Device and IoT identity</a>
+          <a href="solutions#ai-agents">AI agent identity</a>
+          <a href="solutions#evidence">Audit evidence</a>
+          <a href="solutions#industries">By industry</a>
+          <a href="solutions">All solutions</a>
+          <p class="menu-group">Services and resources</p>
+          <a href="services">Professional services</a>
+          <a href="resources">Resources</a>
+          <p class="menu-group">Company</p>
+          <a href="company">About ConfidentIQ</a>
+          <a href="contact">Contact us</a>
+          <a href="privacy">Privacy notice</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero night">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Solution / Post-quantum cryptography</p>
+          <h1>Quantum-safe cryptography across the whole estate, in stages.</h1>
+          <p class="lead">Public-key algorithms sit in your applications, networks, devices, signing pipelines and certificates. ConfidentIQ finds where they are, ranks the risk, tests what each system can accept and migrates in phases you can roll back.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="contact">Talk to us</a>
+            <a class="btn btn-secondary" href="#sequence">See the six stages <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <svg class="dg" viewBox="0 0 520 304" role="img" aria-labelledby="pq-dg-title pq-dg-desc">
+          <title id="pq-dg-title">Five parts of the estate against the six migration stages</title>
+          <desc id="pq-dg-desc">A grid. The rows are applications, networks, devices, signing and certificates. The columns are the six stages: discover, classify, design, validate, migrate and operate. In this illustration applications have completed three stages, networks two, devices one, signing four and certificates five. Every part passes through the same stages at its own pace.</desc>
+
+          <text x="139" y="22">Discover</text>
+          <text x="208" y="22">Classify</text>
+          <text x="277" y="22">Design</text>
+          <text x="346" y="22">Validate</text>
+          <text x="415" y="22">Migrate</text>
+          <text x="484" y="22">Operate</text>
+          <path class="dg-line" d="M0 38h520"/>
+
+          <path class="dg-dash" d="M139 74h345M139 126h345M139 178h345M139 230h345M139 282h345"/>
+
+          <text x="50" y="79">Applications</text>
+          <g class="dg-leaf"><rect x="132" y="67" width="14" height="14" rx="3"/><rect x="201" y="67" width="14" height="14" rx="3"/><rect x="270" y="67" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="339" y="67" width="14" height="14" rx="3"/><rect class="dg-todo" x="408" y="67" width="14" height="14" rx="3"/><rect class="dg-todo" x="477" y="67" width="14" height="14" rx="3"/>
+
+          <text x="50" y="131">Networks</text>
+          <g class="dg-leaf"><rect x="132" y="119" width="14" height="14" rx="3"/><rect x="201" y="119" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="270" y="119" width="14" height="14" rx="3"/><rect class="dg-todo" x="339" y="119" width="14" height="14" rx="3"/><rect class="dg-todo" x="408" y="119" width="14" height="14" rx="3"/><rect class="dg-todo" x="477" y="119" width="14" height="14" rx="3"/>
+
+          <text x="50" y="183">Devices</text>
+          <g class="dg-leaf"><rect x="132" y="171" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="201" y="171" width="14" height="14" rx="3"/><rect class="dg-todo" x="270" y="171" width="14" height="14" rx="3"/><rect class="dg-todo" x="339" y="171" width="14" height="14" rx="3"/><rect class="dg-todo" x="408" y="171" width="14" height="14" rx="3"/><rect class="dg-todo" x="477" y="171" width="14" height="14" rx="3"/>
+
+          <text x="50" y="235">Signing</text>
+          <g class="dg-leaf"><rect x="132" y="223" width="14" height="14" rx="3"/><rect x="201" y="223" width="14" height="14" rx="3"/><rect x="270" y="223" width="14" height="14" rx="3"/><rect x="339" y="223" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="408" y="223" width="14" height="14" rx="3"/><rect class="dg-todo" x="477" y="223" width="14" height="14" rx="3"/>
+
+          <text x="50" y="287">Certificates</text>
+          <g class="dg-leaf"><rect x="132" y="275" width="14" height="14" rx="3"/><rect x="201" y="275" width="14" height="14" rx="3"/><rect x="270" y="275" width="14" height="14" rx="3"/><rect x="339" y="275" width="14" height="14" rx="3"/><rect x="408" y="275" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="477" y="275" width="14" height="14" rx="3"/>
+        </svg>
+          <figcaption class="figure-note">Illustrative view. Not customer data. A filled square is a stage completed. Every part of the estate passes through the same six stages, at its own pace.</figcaption>
+        </figure>
+      </div>
+      <ul class="strip-row" aria-label="Standards the migration follows">
+        <li><strong>Standards in scope</strong></li>
+        <li>NIST FIPS 203 (ML-KEM)</li>
+        <li>NIST FIPS 204 (ML-DSA)</li>
+        <li>NIST FIPS 205 (SLH-DSA)</li>
+        <li>X.509 certificate profiles</li>
+        <li>CycloneDX CBOM</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="problem-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">The problem</p>
+          <h2 id="problem-h">Not a single switch, and not only a PKI matter.</h2>
+        </div>
+        <div>
+          <p>A certificate authority can issue a post-quantum certificate only if everything that presents, carries and checks it can use it. Interoperability is a property of the complete communication path, not of the issuing CA alone.</p>
+        </div>
+      </div>
+      <dl class="spec spec--cards spec--3">
+        <div>
+          <dt>Applications</dt>
+          <dd>An application moves when its libraries, runtimes, drivers and database connections support the target algorithms. One vendor dependency can hold back a whole service.</dd>
+        </div>
+        <div>
+          <dt>Networks</dt>
+          <dd>VPN gateways, Wi-Fi and network access control depend on gateway firmware, IKE and TLS modes and what each client can negotiate. Larger certificates and chains change what fits.</dd>
+        </div>
+        <div>
+          <dt>Devices and firmware</dt>
+          <dd>Gateways, controllers and vehicle units have fixed memory, crypto accelerators and secure elements, and stay in service for years. Many can change only through a firmware update, and some cannot change at all.</dd>
+        </div>
+        <div>
+          <dt>HSMs and key stores</dt>
+          <dd>A key can use only the algorithms its hardware security module or key management service supports at its current firmware. That differs by provider and version.</dd>
+        </div>
+        <div>
+          <dt>Signing pipelines</dt>
+          <dd>Code, artefact, firmware, email and document signatures must verify wherever they are checked, sometimes long after signing. Build systems, package metadata and verifiers all have to agree.</dd>
+        </div>
+        <div>
+          <dt>Certificates and trust stores</dt>
+          <dd>Both the signer and every verifying client must recognise the algorithm and the certificate profile. Trust stores and relying-party software decide what is accepted.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="sequence" aria-labelledby="sequence-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">The sequence</p>
+          <h2 id="sequence-h">Six stages, in order.</h2>
+        </div>
+        <div>
+          <p>The same sequence applies to every part of the estate. Nothing is switched on in production before it has been through the stage in front of it.</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><strong>Discover</strong><span>Build a managed inventory of algorithms, keys, certificates, applications, device firmware and HSM capabilities.</span></li>
+        <li><strong>Classify</strong><span>Rank each by risk, by business impact and by how long its data must stay confidential.</span></li>
+        <li><strong>Design</strong><span>Choose classical, post-quantum or hybrid profiles and trust paths for each system.</span></li>
+        <li><strong>Validate</strong><span>Test certificate size, performance, trust stores and relying-party compatibility.</span></li>
+        <li><strong>Migrate</strong><span>Change enrolment profiles in phases, each with a way back.</span></li>
+        <li><strong>Operate</strong><span>Keep the inventory and the policy current as standards and systems change.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+
+      <div class="row">
+        <div class="row-copy">
+          <p class="eyebrow">Inventory and ranking</p>
+          <h2>Start from what you actually run, then rank it.</h2>
+          <p><a href="ivip">ConfidentIQ IVIP</a> derives the cryptographic inventory from the identities, credentials and keys it already observes, together with CycloneDX CBOM and software inventory imports.</p>
+          <ul class="facts">
+            <li><strong>Two deadlines for each asset.</strong> One for key establishment and one for signatures.</li>
+            <li><strong>Elliptic curves count.</strong> Elliptic-curve keys are treated as at least as urgent as RSA-2048.</li>
+            <li><strong>Impact sets the order.</strong> Priority rises with business impact and with how long the data must stay confidential.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <table class="table">
+            <caption>Illustrative view. Not customer data.</caption>
+            <thead><tr><th scope="col">System</th><th scope="col">In use today</th><th scope="col">Priority</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Customer records API</th><td data-label="In use today">ECDH P-256 for key establishment</td><td data-label="Priority"><span class="tag tag--hot">P1</span></td></tr>
+              <tr><th scope="row">Site-to-site VPN</th><td data-label="In use today">ECDH P-384 for key establishment</td><td data-label="Priority"><span class="tag tag--hot">P2</span></td></tr>
+              <tr><th scope="row">Firmware signing</th><td data-label="In use today">RSA-3072 signatures</td><td data-label="Priority"><span class="tag">P2</span></td></tr>
+              <tr><th scope="row">Internal service mesh</th><td data-label="In use today">ECDSA P-256 signatures</td><td data-label="Priority"><span class="tag">P3</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="row row--flip">
+        <div class="row-copy">
+          <p class="eyebrow">Compatibility testing</p>
+          <h2>Test what each system can accept.</h2>
+          <p>Before production issuance is enabled, we evaluate CA and HSM capability, certificate size and performance, trust-store compatibility, signed firmware and device constraints.</p>
+          <ul class="facts">
+            <li><strong>Measured, not assumed.</strong> Compatibility is read from handshakes with endpoints you allowlist, from your load balancer and CDN logs, and from your software inventory.</li>
+            <li><strong>Every blocker is written down.</strong> Whatever stops an application from moving goes into a register, with an owner and a date.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>The blocker register</h3>
+          <ul class="ruled">
+            <li><strong>Library or runtime</strong><span>The software cannot yet use the target algorithm</span></li>
+            <li><strong>HSM or KMS</strong><span>Firmware or algorithm support is missing</span></li>
+            <li><strong>Protocol</strong><span>No post-quantum standard exists for it yet</span></li>
+            <li><strong>Client</strong><span>A relying party cannot negotiate the target</span></li>
+            <li><strong>Vendor dependency</strong><span>The change depends on a supplier</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="row-copy">
+          <p class="eyebrow">Phased cutover</p>
+          <h2>Migrate in phases, with a way back.</h2>
+          <p>Cutover happens through phased changes to enrolment profiles, system by system.</p>
+          <ul class="facts">
+            <li><strong>Side by side during the transition.</strong> Classical and post-quantum credentials can run in parallel, or over two trust paths, where the systems on both ends interoperate.</li>
+            <li><strong>Each phase has a rollback.</strong></li>
+            <li><strong>Hybrid or pure is your policy choice.</strong> Whether to use hybrid or pure post-quantum profiles can differ by jurisdiction.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Three certificate profiles</h3>
+          <ul class="ruled">
+            <li><strong>Classical</strong><span>RSA and ECDSA certificates. The broadest support today across embedded and enterprise systems.</span></li>
+            <li><strong>Post-quantum</strong><span>ML-DSA certificate profiles. Signer and verifying clients must both recognise the algorithm and the profile.</span></li>
+            <li><strong>Hybrid transition</strong><span>Classical and post-quantum credentials in parallel, or a compatible composite format. Chosen to match verifiers, HSM providers and rollback needs.</span></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--night night" aria-labelledby="playbooks-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Playbooks</p>
+          <h2 id="playbooks-h">Ten migration playbooks.</h2>
+        </div>
+        <div>
+          <p>Each application domain has its own constraints, so each has its own playbook. Most of them are not PKI work.</p>
+        </div>
+      </div>
+      <ol class="cards cards--2">
+        <li class="card"><p class="card-num">01</p><h3>Internal TLS and service mesh</h3><p>TLS stack readiness, certificate size and chain impact, parallel credentials and mTLS trust</p></li>
+        <li class="card"><p class="card-num">02</p><h3>Internet-facing and external TLS</h3><p>Public ecosystem limitations, client support and conservative trust-path planning</p></li>
+        <li class="card"><p class="card-num">03</p><h3>Workload and Kubernetes identities</h3><p>Short-lived certificates, sidecars, distribution and workload verifier support</p></li>
+        <li class="card"><p class="card-num">04</p><h3>VPN and network access</h3><p>Gateway firmware, IKE and TLS modes, client compatibility and rollback</p></li>
+        <li class="card"><p class="card-num">05</p><h3>Wi-Fi, 802.1X and NAC</h3><p>EAP-TLS supplicant readiness, device fleet coverage and certificate sizes</p></li>
+        <li class="card"><p class="card-num">06</p><h3>Code and artefact signing</h3><p>Build-system signing policy, verifier support, package metadata and key custody</p></li>
+        <li class="card"><p class="card-num">07</p><h3>Email, S/MIME and document signing</h3><p>Recipient and relying-party software compatibility, and long-term validation</p></li>
+        <li class="card"><p class="card-num">08</p><h3>IoT and OT gateways</h3><p>Memory, crypto accelerator, secure element, firmware and offline validation</p></li>
+        <li class="card"><p class="card-num">09</p><h3>Automotive and connected devices</h3><p>ECU hardware budgets, production provisioning and vehicle lifecycle</p></li>
+        <li class="card"><p class="card-num">10</p><h3>Enterprise databases and APIs</h3><p>Drivers, libraries, database TLS compatibility and staged deployment</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="standards-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Standards</p>
+          <h2 id="standards-h">What the standards say.</h2>
+        </div>
+        <div>
+          <p>The algorithms are published. How they are carried in certificates and protocols is settled in some places and not in others. We keep the two apart.</p>
+        </div>
+      </div>
+      <dl class="spec spec--cards spec--3">
+        <div>
+          <dt>ML-DSA (FIPS 204)</dt>
+          <dd>A signature algorithm. It is used in certificate signing profiles, in X.509 environments that are compatible with it.</dd>
+        </div>
+        <div>
+          <dt>SLH-DSA (FIPS 205)</dt>
+          <dd>A second standardised signature family. It is considered for signing profiles on the same condition: the environment must be compatible.</dd>
+        </div>
+        <div>
+          <dt>ML-KEM (FIPS 203)</dt>
+          <dd>A key-establishment mechanism. It is not a certificate signature algorithm, and a CA does not sign with it. This is one reason the migration reaches beyond the PKI.</dd>
+        </div>
+        <div>
+          <dt>Hybrid and composite certificates</dt>
+          <dd>Hybrid X.509 formats are not universally standardised and not universally consumable. Each production profile needs explicit validation with the relying parties that will use it.</dd>
+        </div>
+        <div>
+          <dt>Classical RSA and ECDSA</dt>
+          <dd>They remain available under an explicit security policy and cryptoperiod limits. Classical and post-quantum deployments are expected to coexist.</dd>
+        </div>
+        <div>
+          <dt>Legacy devices</dt>
+          <dd>A proxy in front of a legacy device can protect the upstream connection with modern cryptography. It does not upgrade the cryptography of the device itself.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="engagement-h">
+    <div class="wrap split">
+      <div class="split-copy split-copy--sticky">
+        <p class="eyebrow">What you get</p>
+        <h2 id="engagement-h">The engagement.</h2>
+        <p>A post-quantum engagement combines an inventory, a set of governed certificate profiles and a migration team. It is scoped to your estate and run with the owners of each system.</p>
+        <p>It leaves you with records an auditor can read: what was found, how it was ranked, what was tested and what changed.</p>
+      </div>
+      <ul class="checks">
+        <li><strong>Cryptographic inventory.</strong> Algorithms, keys, certificates, applications, device firmware and HSM capabilities, with CycloneDX CBOM import and export.</li>
+        <li><strong>Risk ranking.</strong> Every asset ranked against its key-establishment and signature deadlines, with a business priority from P1 to P4.</li>
+        <li><strong>Blocker register and capability matrix.</strong> What stops each application from moving, and which algorithms each HSM and KMS supports by provider and version.</li>
+        <li><strong>Migration profiles.</strong> Classical, post-quantum and hybrid certificate profiles under central policy.</li>
+        <li><strong>Compatibility testing.</strong> Size, performance, trust-store and relying-party tests before production issuance is enabled.</li>
+        <li><strong>Playbooks by application domain.</strong> The ten above, applied to the systems you run.</li>
+        <li><strong>Staged cutover.</strong> Phased enrolment profile changes, each with a rollback.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="fit-h">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The rest of the trust layer</p>
+        <h2 id="fit-h">How the parts fit.</h2>
+      </div>
+      <div class="cards cards--4">
+        <a class="card" href="ivip">
+          <span class="card-kicker">Product</span>
+          <h3>ConfidentIQ IVIP</h3>
+          <p>Provides the inventory, the risk ranking and the blocker register.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a class="card" href="enterprise-pki">
+          <span class="card-kicker">Product</span>
+          <h3>Enterprise PKI</h3>
+          <p>Issues classical, post-quantum and hybrid certificate profiles from one governed framework, at the centre.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a class="card" href="micro-ca">
+          <span class="card-kicker">Product</span>
+          <h3>Micro CA</h3>
+          <p>Issues the same governed profiles at each site.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a class="card" href="services">
+          <span class="card-kicker">Service</span>
+          <h3>Professional services</h3>
+          <p>Runs the design, the testing and the cutover alongside your team.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band night" aria-labelledby="talk-h">
+    <div class="wrap">
+      <h2 id="talk-h">Start with the inventory.</h2>
+      <p>Tell us what you run and which systems concern you most. We will reply by email.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="contact">Talk to us</a>
+        <a class="btn btn-secondary" href="mailto:hello@confidentiq.com">hello@confidentiq.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer night">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="./" aria-label="ConfidentIQ home">
+          <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
+          <span>ConfidentIQ</span>
+        </a>
+        <p>The trust layer for regulated enterprises.</p>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="ivip">ConfidentIQ IVIP</a></li>
+          <li><a href="enterprise-pki">Enterprise PKI</a></li>
+          <li><a href="micro-ca">Micro CA</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="post-quantum">Post-quantum cryptography</a></li>
+          <li><a href="solutions#outages">Certificate outages</a></li>
+          <li><a href="solutions#sovereign">Air-gapped and sovereign PKI</a></li>
+          <li><a href="solutions#devices">Device and IoT identity</a></li>
+          <li><a href="solutions#ai-agents">AI agent identity</a></li>
+          <li><a href="solutions#industries">By industry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Services and resources</h2>
+        <ul>
+          <li><a href="services">Professional services</a></li>
+          <li><a href="services#managed">Managed PKI</a></li>
+          <li><a href="resources">White papers and guides</a></li>
+          <li><a href="resources#glossary">Glossary</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="company">About ConfidentIQ</a></li>
+          <li><a href="contact">Contact us</a></li>
+          <li><a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a></li>
+          <li><a href="privacy">Privacy notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ConfidentIQ. All rights reserved.</p>
+      <p>This site sets no cookies. The contact form sends what you enter to us by email.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

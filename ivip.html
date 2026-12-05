@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1524">
+<title>ConfidentIQ IVIP - Identity visibility and intelligence for machine identities and cryptography</title>
+<meta name="description" content="ConfidentIQ IVIP is an Identity Visibility and Intelligence Platform for machine identities and cryptography: every machine identity and key, who owns it, what breaks if it fails, and how to fix it through the tools you already own. It never holds your keys.">
+<link rel="canonical" href="https://www.confidentiq.com/ivip">
+<meta property="og:title" content="ConfidentIQ IVIP - See, understand and fix every machine identity and key">
+<meta property="og:description" content="Every machine identity and key: who owns it, what breaks if it fails, when it expires or becomes quantum-unsafe, and how to fix it through the tools you already own.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.confidentiq.com/ivip">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="layout.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="content.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-bar night">
+    <a class="brand" href="./" aria-label="ConfidentIQ home">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
+      <span>ConfidentIQ</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li class="has-menu">
+          <a href="./#offerings" class="is-current">Products</a>
+          <div class="submenu">
+            <a href="ivip" aria-current="page"><strong>ConfidentIQ IVIP</strong><span>Identity visibility and intelligence</span></a>
+            <a href="enterprise-pki"><strong>Enterprise PKI</strong><span>Certificate and attribute authority</span></a>
+            <a href="micro-ca"><strong>Micro CA</strong><span>Local issuance for sites and fleets</span></a>
+          </div>
+        </li>
+        <li class="has-menu">
+          <a href="solutions">Solutions</a>
+          <div class="submenu submenu--two">
+            <a href="post-quantum"><strong>Post-quantum cryptography</strong><span>Inventory, rank and migrate in stages</span></a>
+            <a href="solutions#outages"><strong>Certificate outages</strong><span>See expiry early and renew automatically</span></a>
+            <a href="solutions#sovereign"><strong>Air-gapped and sovereign PKI</strong><span>Keep the root and the data where rules require</span></a>
+            <a href="solutions#devices"><strong>Device and IoT identity</strong><span>Certificates issued where devices are</span></a>
+            <a href="solutions#ai-agents"><strong>AI agent identity</strong><span>An owner and a limit for every agent</span></a>
+            <a href="solutions#evidence"><strong>Audit evidence</strong><span>Records an auditor can read</span></a>
+            <a href="solutions#industries"><strong>By industry</strong><span>Finance, manufacturing, energy and more</span></a>
+            <a href="solutions"><strong>All solutions</strong><span>Start from the problem you have</span></a>
+          </div>
+        </li>
+        <li><a href="services">Services</a></li>
+        <li><a href="resources">Resources</a></li>
+        <li class="has-menu">
+          <a href="company">Company</a>
+          <div class="submenu submenu--right">
+            <a href="company"><strong>About ConfidentIQ</strong><span>Who we are and what we commit to</span></a>
+            <a href="contact"><strong>Contact us</strong><span>Talk to the team that builds it</span></a>
+            <a href="privacy"><strong>Privacy notice</strong><span>What this site collects</span></a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch theme" hidden>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="contact">Talk to us</a>
+      <details class="menu">
+        <summary><svg class="menu-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5.5h12"/><path d="M2 10.5h12"/></svg><span>Menu</span></summary>
+        <nav class="menu-links" aria-label="Main, small screens">
+          <p class="menu-group">Products</p>
+          <a href="ivip" aria-current="page">ConfidentIQ IVIP</a>
+          <a href="enterprise-pki">Enterprise PKI</a>
+          <a href="micro-ca">Micro CA</a>
+          <p class="menu-group">Solutions</p>
+          <a href="post-quantum">Post-quantum cryptography</a>
+          <a href="solutions#outages">Certificate outages</a>
+          <a href="solutions#sovereign">Air-gapped and sovereign PKI</a>
+          <a href="solutions#devices">Device and IoT identity</a>
+          <a href="solutions#ai-agents">AI agent identity</a>
+          <a href="solutions#evidence">Audit evidence</a>
+          <a href="solutions#industries">By industry</a>
+          <a href="solutions">All solutions</a>
+          <p class="menu-group">Services and resources</p>
+          <a href="services">Professional services</a>
+          <a href="resources">Resources</a>
+          <p class="menu-group">Company</p>
+          <a href="company">About ConfidentIQ</a>
+          <a href="contact">Contact us</a>
+          <a href="privacy">Privacy notice</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero night">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Product / Identity visibility and intelligence</p>
+          <h1>See, understand and fix every machine identity and key.</h1>
+          <p class="lead">ConfidentIQ IVIP is an Identity Visibility and Intelligence Platform (IVIP) for machine identities and cryptography. It shows every identity and key, who owns it, what breaks if it fails, when it expires or becomes quantum-unsafe, and how to fix it through the tools you already own.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="contact">Talk to us</a>
+            <a class="btn btn-secondary" href="#how">See how it works <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <svg class="dg" viewBox="0 0 520 368" role="img" aria-labelledby="iv-dg-title iv-dg-desc">
+          <title id="iv-dg-title">ConfidentIQ IVIP sits above the systems you already run</title>
+          <desc id="iv-dg-desc">One wide layer, ConfidentIQ IVIP, has three jobs: see, understand and act. Below it are your own systems in two groups. The first group knows what exists: certificate managers and CAs, secret and key stores, cloud IAM and directories, workloads and AI agents. The second group knows who owns it: CMDB and assets, change and tickets, risk and compliance, HR and security signals. ConfidentIQ IVIP reads both groups. Approved fixes go down to the system that owns the credential.</desc>
+
+          <rect class="dg-box" x="2" y="2" width="516" height="110" rx="10"/>
+          <text x="260" y="27">ConfidentIQ IVIP</text>
+          <rect class="dg-box" x="12" y="40" width="158" height="62" rx="10"/>
+          <text x="91" y="66">See</text>
+          <text class="dg-sub" x="91" y="86">every identity and key</text>
+          <rect class="dg-box" x="181" y="40" width="158" height="62" rx="10"/>
+          <text x="260" y="66">Understand</text>
+          <text class="dg-sub" x="260" y="86">owner, impact, risk</text>
+          <rect class="dg-box" x="350" y="40" width="158" height="62" rx="10"/>
+          <text x="429" y="66">Act</text>
+          <text class="dg-sub" x="429" y="86">approved fixes, verified</text>
+
+          <path class="dg-line" d="M64 168v-54M58 122l6-8 6 8M392 168v-54M386 122l6-8 6 8"/>
+          <text class="dg-sub dg-start" x="76" y="146">reads</text>
+          <text class="dg-sub dg-start" x="404" y="146">reads</text>
+          <path class="dg-accent-line" d="M160 112v54M154 158l6 8 6-8"/>
+          <text class="dg-accent-text dg-start" x="172" y="146">approved fixes</text>
+
+          <rect class="dg-fence" x="2" y="168" width="252" height="196" rx="10"/>
+          <text class="dg-sub" x="128" y="190">Systems that know what exists</text>
+          <rect class="dg-box" x="12" y="202" width="232" height="32" rx="10"/>
+          <text x="128" y="223">Certificate managers and CAs</text>
+          <rect class="dg-box" x="12" y="242" width="232" height="32" rx="10"/>
+          <text x="128" y="263">Secret and key stores</text>
+          <rect class="dg-box" x="12" y="282" width="232" height="32" rx="10"/>
+          <text x="128" y="303">Cloud IAM and directories</text>
+          <rect class="dg-box" x="12" y="322" width="232" height="32" rx="10"/>
+          <text x="128" y="343">Workloads and AI agents</text>
+
+          <rect class="dg-fence" x="266" y="168" width="252" height="196" rx="10"/>
+          <text class="dg-sub" x="392" y="190">Systems that know who owns it</text>
+          <rect class="dg-box" x="276" y="202" width="232" height="32" rx="10"/>
+          <text x="392" y="223">CMDB and assets</text>
+          <rect class="dg-box" x="276" y="242" width="232" height="32" rx="10"/>
+          <text x="392" y="263">Change and tickets</text>
+          <rect class="dg-box" x="276" y="282" width="232" height="32" rx="10"/>
+          <text x="392" y="303">Risk and compliance</text>
+          <rect class="dg-box" x="276" y="322" width="232" height="32" rx="10"/>
+          <text x="392" y="343">HR and security signals</text>
+        </svg>
+          <figcaption class="figure-note">ConfidentIQ IVIP reads the systems you already run. An approved fix is carried out by the system that owns the credential.</figcaption>
+        </figure>
+      </div>
+      <ul class="hero-facts" aria-label="What ConfidentIQ IVIP never does">
+        <li><strong>It holds no keys.</strong> Metadata and fingerprints only, never private keys or secret values.</li>
+        <li><strong>It sits in no path.</strong> No login and no issuance passes through it. If it stops, nothing in your estate breaks.</li>
+        <li><strong>It acts through your tools.</strong> Your certificate manager, your vault and your directory make the change.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-h">Six steps from read access to a verified fix.</h2>
+        </div>
+        <div>
+          <p>ConfidentIQ IVIP is not an inventory with extras. It is one loop that starts with read access to the systems you already run and ends when a fix has been checked.</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><strong>Connect</strong><span>You grant read access to the systems that hold your identities, credentials and keys.</span></li>
+        <li><strong>Collect</strong><span>A full snapshot first, then changes and events. Metadata and fingerprints only, never private keys or secret values.</span></li>
+        <li><strong>Join</strong><span>Records that describe the same thing become one, linked to an application and an owner.</span></li>
+        <li><strong>Score</strong><span>Every risk type runs as a rule. Business impact sets a priority from P1 to P4.</span></li>
+        <li><strong>Plan</strong><span>A question over the graph becomes a campaign, with a playbook for each kind of risk.</span></li>
+        <li><strong>Act and verify</strong><span>A person approves one exact action. The owning system carries it out, and four checks confirm it.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--flush">
+    <div class="wrap">
+
+      <div class="row row--top">
+        <div class="row-copy">
+          <p class="eyebrow">01 / See</p>
+          <h2>See everything that exists, and who answers for it.</h2>
+          <p>ConfidentIQ IVIP manages non-human identities, each with its accounts, credentials and keys.</p>
+          <ul class="terms" aria-label="Non-human identities it manages">
+            <li>Service accounts</li>
+            <li>Workloads</li>
+            <li>Devices</li>
+            <li>Bots</li>
+            <li>Pipelines</li>
+            <li>AI agents</li>
+          </ul>
+          <p class="note">People appear only as owners, sponsors and approvers. No risk is scored on a person.</p>
+          <ul class="facts">
+            <li><strong>Two kinds of system, joined.</strong> Some systems know what exists. Alone, they give a very long list. Others know who owns it and what it matters to. Alone, they give an organisation chart. The product is the join.</li>
+            <li><strong>A collector you deploy.</strong> Systems inside your network are read by a collector that you deploy. Only metadata and fingerprints leave it. There is no sensor, no tap and no network scan.</li>
+            <li><strong>Many records become one.</strong> Exact matches come first: a public-key hash, an issuer and serial number, a cloud resource ID, a SPIFFE ID. Every inferred link carries a confidence, and an owner's confirmation makes it certain.</li>
+            <li><strong>One graph, for any date.</strong> Identities, accounts, credentials, keys, applications and owners are nodes, with the links between them. It is built from observations that are only ever added, never edited, so it can be rebuilt for any date an auditor asks about.</li>
+          </ul>
+        </div>
+        <div class="row-side">
+          <div class="panel">
+            <h3>Systems that know what exists</h3>
+            <ul class="ruled">
+              <li><strong>Certificate managers and CAs</strong><span>Certificates, templates and the reissue path</span></li>
+              <li><strong>Secret and key stores</strong><span>Age and rotation state, never the values</span></li>
+              <li><strong>Cloud IAM, identity providers and directories</strong><span>Roles, access keys, service principals and recorded owners</span></li>
+              <li><strong>Governance and privileged access tools</strong><span>Machine account owners, and which accounts are vaulted</span></li>
+              <li><strong>Workloads, code and AI agent platforms</strong><span>Service accounts, tokens, leak alerts, and each agent with its sponsor</span></li>
+              <li><strong>Load balancer logs</strong><span>Who still connects after a fix</span></li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>Systems that know who owns it</h3>
+            <ul class="ruled">
+              <li><strong>CMDB</strong><span>Application, criticality and team</span></li>
+              <li><strong>Change and tickets</strong><span>A change record for each fix</span></li>
+              <li><strong>Risk and compliance</strong><span>Designations that you declare</span></li>
+              <li><strong>HR</strong><span>Whether an owner still works here</span></li>
+              <li><strong>Security signals</strong><span>A leak or a revocation, as it happens</span></li>
+              <li><strong>Crypto inventory imports</strong><span>Algorithms inside application code</span></li>
+              <li><strong>Chat and approvals</strong><span>Where owners confirm and approve</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="row row--flip row--top">
+        <div class="row-copy">
+          <p class="eyebrow">02 / Understand</p>
+          <h2>Understand what matters first, and why.</h2>
+          <ul class="facts">
+            <li><strong>Every risk is a rule.</strong> Each kind of risk is a rule over the graph, held in an open registry that you can read and add to. The rules cover credentials and keys, ownership and people, reach and dependency, and AI agents.</li>
+            <li><strong>Priority from P1 to P4.</strong> Business impact turns a risk into a priority band, with the factors shown: criticality, designation, how many things depend on it, and exposure. There are no monetary estimates.</li>
+            <li><strong>Same event, different answer.</strong> A leaked key on a payments application that is designated critical and has three dependents is a P1. The same key in a developer sandbox with nothing depending on it is a P4.</li>
+            <li><strong>One timeline for each application.</strong> The horizon puts expiries, changes in certificate lifetime, quantum deadlines and planned fixes side by side.</li>
+            <li><strong>Choke points.</strong> The one credential, key or identity that the most high-priority paths pass through, so one fix closes the most.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <table class="table">
+            <caption>Illustrative view. Not customer data.</caption>
+            <thead><tr><th scope="col">Finding</th><th scope="col">Factors shown</th><th scope="col">Priority</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Leaked key on the payments application</th><td data-label="Factors shown">Critical function, three dependents</td><td data-label="Priority"><span class="tag tag--hot">P1</span></td></tr>
+              <tr><th scope="row">Payments API certificate expires in 12 days</th><td data-label="Factors shown">Critical function, exposed to the internet</td><td data-label="Priority"><span class="tag tag--hot">P1</span></td></tr>
+              <tr><th scope="row">Records archive key is RSA-2048</th><td data-label="Factors shown">Regulatory scope, long-lived data</td><td data-label="Priority"><span class="tag">P2</span></td></tr>
+              <tr><th scope="row">Support agent has no human in the chain</th><td data-label="Factors shown">One dependent, internal only</td><td data-label="Priority"><span class="tag">P3</span></td></tr>
+              <tr><th scope="row">Leaked key in a developer sandbox</th><td data-label="Factors shown">Nothing depends on it</td><td data-label="Priority"><span class="tag">P4</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="row row--top">
+        <div class="row-copy">
+          <p class="eyebrow">03 / Act</p>
+          <h2>Act through the tools you already own.</h2>
+          <ul class="facts">
+            <li><strong>Work runs as campaigns.</strong> The horizon shows a cluster of deadlines, a question over the graph captures it, and the question becomes a campaign with a goal and a burn-down to closure.</li>
+            <li><strong>A playbook for each kind of risk.</strong> It sets out the ordered actions: reissue, rotate, revoke, disable, reassign owner or retire.</li>
+            <li><strong>Your system of record makes the change.</strong> Every action is carried out by the system that owns the credential: your certificate manager, your vault, your directory. A change record is written where your operations team already tracks work.</li>
+            <li><strong>Closed only when four checks agree.</strong> If one fails, the change is rolled back through the same system, and both the failure and the restoration are kept as evidence records for your auditors.</li>
+            <li><strong>When nothing can act.</strong> Where no system of record can act for a target, ConfidentIQ IVIP records the finding and names an owner.</li>
+          </ul>
+        </div>
+        <div class="row-side">
+          <div class="panel">
+            <h3>Approval rules</h3>
+            <ul class="ruled">
+              <li><strong>Off by default</strong><span>Nothing runs automatically unless you write a policy that allows it.</span></li>
+              <li><strong>Never for P1 or P2</strong><span>An action on a P1 or P2 risk always needs an approver.</span></li>
+              <li><strong>One exact action</strong><span>An approval covers one action and expires. Change the action and the approval is void.</span></li>
+              <li><strong>Separate hands</strong><span>The requester cannot approve their own action.</span></li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>Four checks before a fix is closed</h3>
+            <ol class="steps steps--stack">
+              <li><strong>Confirmed</strong><span>The system of record confirms the change.</span></li>
+              <li><strong>Presented</strong><span>The endpoint presents the expected credential and chain.</span></li>
+              <li><strong>Connected</strong><span>Known dependents still connect.</span></li>
+              <li><strong>Stable</strong><span>Health holds for a set window before the old credential is removed.</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="roles-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">AI in the loop</p>
+          <h2 id="roles-h">Two AI roles, kept apart on purpose.</h2>
+        </div>
+        <div>
+          <p>The role that proposes a change cannot make it, and the role that makes it does only what was approved.</p>
+        </div>
+      </div>
+      <div class="cards cards--2">
+        <article class="card">
+          <p class="card-kicker">Proposes</p>
+          <h3>The Analyst</h3>
+          <p>Explains a risk, drafts a playbook and answers what-if questions.</p>
+          <p class="meta"><strong>Never:</strong> changes a system.</p>
+        </article>
+        <article class="card">
+          <p class="card-kicker">Carries out</p>
+          <h3>The Operator</h3>
+          <p>Carries out an approved playbook step by step, verifies each step, rolls back on failure and writes the evidence.</p>
+          <p class="meta"><strong>Never:</strong> chooses what to change, and never approves.</p>
+        </article>
+      </div>
+      <p class="note" style="margin-top:1.5rem">Both appear in your own graph as identities, with their own credentials and reach, scored like everything else.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="layer-h">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Where it sits</p>
+        <h2 id="layer-h">A layer above your control planes, never in the path.</h2>
+        <p>The systems that issue certificates, authenticate logins and store secrets are control planes. They stay yours and stay in charge. ConfidentIQ IVIP is a posture plane above them, what analysts call an identity visibility and intelligence platform. It reads them all, joins them and acts through them. We hold facts about keys, never keys.</p>
+      </div>
+      <div class="panel">
+        <div class="table-scroll" role="region" aria-labelledby="layer-h" tabindex="0">
+          <table class="table table--compare">
+            <thead><tr><th scope="col">Question</th><th scope="col">Control plane</th><th scope="col">ConfidentIQ IVIP</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">If it goes down</th><td data-label="Control plane">Logins fail, certificates stop issuing, applications break</td><td data-label="ConfidentIQ IVIP">Nothing in your estate breaks. You lose visibility for a while</td></tr>
+              <tr><th scope="row">What it holds</th><td data-label="Control plane">Private keys, passwords, tokens</td><td data-label="ConfidentIQ IVIP">Facts about them, never the values</td></tr>
+              <tr><th scope="row">Its view</th><td data-label="Control plane">Its own estate only</td><td data-label="ConfidentIQ IVIP">All of them, joined to applications and owners</td></tr>
+              <tr><th scope="row">Relationship to the others</th><td data-label="Control plane">Each aims to be the system of record</td><td data-label="ConfidentIQ IVIP">Integrates with all of them</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flush" aria-labelledby="cover-h">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Coverage</p>
+        <h2 id="cover-h">What it covers</h2>
+      </div>
+      <dl class="spec spec--cards">
+        <div>
+          <dt>Machine identities</dt>
+          <dd>Service accounts, workloads, devices, bots and pipelines, each with its accounts, its credentials and its cryptographic material. A certificate, a token or a secret is a credential, and it is covered by its metadata, never its value.</dd>
+        </div>
+        <div>
+          <dt>AI agents</dt>
+          <dd>Every agent, the account it runs as, what it can reach, its sponsor and who it acted for. The delegation chain is shown one step deep with evidence and marked unknown beyond that. Rules specific to agents flag an agent with no owner, no human in the chain, a long-lived static credential or a grant wider than its task.</dd>
+        </div>
+        <div>
+          <dt>Quantum and cryptographic risk</dt>
+          <dd>Two deadlines for every asset, one for key establishment and one for signatures. Elliptic-curve keys are treated as at least as urgent as RSA-2048, and data that must stay confidential longest moves first. Each application carries a blocker register: library, HSM or KMS, protocol, client or vendor, each entry with an owner and a date. It is built from the keys observed, crypto inventory imports and software inventory, with no code scanning. See <a href="post-quantum">post-quantum cryptography</a>.</dd>
+        </div>
+        <div>
+          <dt>Ownership and lifecycle</dt>
+          <dd>Owners, sponsors and approvers, each with a lifecycle state fed from your identity provider, governance or HR system. When an owner leaves, what they owned is flagged at once and a successor is proposed. Disagreements between sources are shown as findings, never resolved silently.</dd>
+        </div>
+        <div>
+          <dt>Campaigns and evidence</dt>
+          <dd>Every finding lives in a campaign: a goal, a scope defined by a saved question, and a burn-down to closure. Every action, human override and risk change leaves an immutable evidence record that can be exported for auditors.</dd>
+        </div>
+        <div>
+          <dt>Compliance profiles</dt>
+          <dd>You select the profiles that apply, including DORA, PCI DSS 4.0.1, the OWASP Non-Human Identities Top 10 and CIS Controls. The evidence view and the required fields follow, such as purpose, review date and cryptoperiod.</dd>
+        </div>
+        <div>
+          <dt>Open formats</dt>
+          <dd>A Shared Signals receiver, CycloneDX CBOM import and export, OCSF export, SCIM read and SPIFFE trust bundle ingestion. Your whole graph can be exported on demand in an open format, and deleted at your request.</dd>
+        </div>
+        <div>
+          <dt>Extending it</dt>
+          <dd>A new system is one more connector. A new regulation is a new compliance profile, held as data. A new kind of risk is a new rule in the registry. None of these changes the architecture.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section--night night" aria-labelledby="never-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Limits by design</p>
+          <h2 id="never-h">What it never does, even when asked.</h2>
+        </div>
+        <div>
+          <p>These limits are part of the design. They are the reason an outage of ConfidentIQ IVIP cannot become an outage of your business.</p>
+        </div>
+      </div>
+      <ul class="nevers">
+        <li><strong>Become a control plane</strong><span>It is not a CA, an identity provider, a token broker or a secrets store.</span></li>
+        <li><strong>Hold a key or a secret</strong><span>No private key and no secret value reaches it, not even a newly rotated one.</span></li>
+        <li><strong>Run scripts on your machines</strong><span>There is no generic executor and no script runner.</span></li>
+        <li><strong>Watch your endpoints or network</strong><span>No agent, sensor or tap on endpoints, no network discovery and no source code scanning.</span></li>
+        <li><strong>Score risk on people</strong><span>People appear as owners, sponsors and approvers only.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="fit-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">The rest of the trust layer</p>
+          <h2 id="fit-h">Where ConfidentIQ IVIP fits.</h2>
+        </div>
+        <div>
+          <p>ConfidentIQ IVIP is the picture of every identity that already exists, whichever authority or tool created it.</p>
+        </div>
+      </div>
+      <div class="cards cards--4">
+        <a class="card" href="enterprise-pki">
+          <span class="card-kicker">Product</span>
+          <h3>Enterprise PKI</h3>
+          <p>The authority that issues identities, centrally.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a class="card" href="micro-ca">
+          <span class="card-kicker">Product</span>
+          <h3>Micro CA</h3>
+          <p>The authority that issues identities at each site.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a class="card" href="post-quantum">
+          <span class="card-kicker">Service</span>
+          <h3>Post-quantum cryptography</h3>
+          <p>The cryptographic inventory and quantum risk ranking are the starting point for a migration across applications, networks, devices and certificates.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a class="card" href="services">
+          <span class="card-kicker">Service</span>
+          <h3>Professional services</h3>
+          <p>PKI design, migration and managed operations.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band night" aria-labelledby="talk-h">
+    <div class="wrap">
+      <h2 id="talk-h">Find out what you have, who owns it and what to fix first.</h2>
+      <p>Tell us which systems hold your certificates, keys and service accounts today. We will reply by email.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="contact">Talk to us</a>
+        <a class="btn btn-secondary" href="mailto:hello@confidentiq.com">hello@confidentiq.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer night">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="./" aria-label="ConfidentIQ home">
+          <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
+          <span>ConfidentIQ</span>
+        </a>
+        <p>The trust layer for regulated enterprises.</p>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="ivip">ConfidentIQ IVIP</a></li>
+          <li><a href="enterprise-pki">Enterprise PKI</a></li>
+          <li><a href="micro-ca">Micro CA</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="post-quantum">Post-quantum cryptography</a></li>
+          <li><a href="solutions#outages">Certificate outages</a></li>
+          <li><a href="solutions#sovereign">Air-gapped and sovereign PKI</a></li>
+          <li><a href="solutions#devices">Device and IoT identity</a></li>
+          <li><a href="solutions#ai-agents">AI agent identity</a></li>
+          <li><a href="solutions#industries">By industry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Services and resources</h2>
+        <ul>
+          <li><a href="services">Professional services</a></li>
+          <li><a href="services#managed">Managed PKI</a></li>
+          <li><a href="resources">White papers and guides</a></li>
+          <li><a href="resources#glossary">Glossary</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="company">About ConfidentIQ</a></li>
+          <li><a href="contact">Contact us</a></li>
+          <li><a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a></li>
+          <li><a href="privacy">Privacy notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ConfidentIQ. All rights reserved.</p>
+      <p>This site sets no cookies. The contact form sends what you enter to us by email.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
